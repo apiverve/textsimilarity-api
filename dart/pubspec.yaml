@@ -1,6 +1,6 @@
 name: apiverve_textsimilarity
 description: "Text Similarity compares two text strings and calculates their percentage match score. It returns case-insensitive and case-sensitive similarity scores plus the count and proportion of differing words."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/textsimilarity?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/textsimilarity-api/tree/main/dart
 
